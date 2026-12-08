@@ -523,7 +523,8 @@
         /* Footer: compact double column, well under one viewport tall */
         footer { margin-top: 44px; }
         footer .cols { gap: 16px 14px; padding: 22px 0 10px; }
-        footer .legal { padding: 10px 0 calc(18px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); }
+        footer .legal { padding: 10px 0 calc(18px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); flex-direction: column; flex-wrap: nowrap; align-items: center; justify-content: center; text-align: center; gap: 3px; font-size: .72rem; line-height: 1.35; }
+        footer .legal span { max-width: 100%; overflow-wrap: normal; word-break: normal; hyphens: none; text-wrap: balance; }
         /* WhatsApp float: smaller, clear of footer text at page end */
         .wa-float { width: 52px; height: 52px; right: 14px; bottom: calc(14px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); }
         .wa-float svg { width: 26px; height: 26px; }
@@ -1282,7 +1283,7 @@
           </div>
         </div>
         <div class="legal">
-          <span>© 2026 ODTC Homes &amp; Apartments. All rights reserved.</span>
+          <span>© 2026 ODTC Homes &amp; Apartments · All rights reserved.</span>
           <span>Privacy Policy &nbsp;·&nbsp; Terms of Service</span>
         </div>
       </div>
